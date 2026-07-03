@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**bhatti4says/bhatti4says** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+With over 15 years of experience in IT infrastructure, networking, and security engineering, I specialize in building resilient and secure enterprise environments.
 
-Here are some ideas to get you started:
+My professional journey has been rooted in:
+- 🔐 Security Engineering
+- 🌐 Network Infrastructure
+- 🛡️ Enterprise Security Solutions
+- ⚙️ Systems Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm expanding my skills in:
+- 🐧 Linux Administration
+- 🚀 DevOps Methodologies
+- ☁️ Cloud Technologies
+- 🤖 Automation & Infrastructure as Code
+
+I enjoy solving complex technical challenges, optimizing infrastructure, and learning technologies that bridge traditional operations with modern DevOps practices.
